@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: bq_tutorial
+    database: claude-code-ai
+    schema: bq_tutorial
+    tables:
+      - name: users
+      - name: orders
+      - name: access_logs

@@ -1,0 +1,13 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# dbt
+bigquery_dbt/target/
+bigquery_dbt/logs/
+bigquery_dbt/dbt_packages/
+bigquery_dbt/.user.yml
+
+# Credentials
+*.json

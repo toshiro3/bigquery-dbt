@@ -1,0 +1,14 @@
+bigquery_dbt:
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: your-gcp-project-id
+      dataset: bq_tutorial
+      location: asia-northeast1
+      keyfile: /path/to/your-service-account-key.json
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      priority: interactive
+      threads: 1
+  target: dev

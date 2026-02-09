@@ -1,0 +1,10 @@
+# models/mart/_schema.yml
+version: 2
+
+models:
+  - name: mart_user_orders
+    columns:
+      - name: user_id
+        tests:
+          - not_null
+          - unique

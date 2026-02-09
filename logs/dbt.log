@@ -1,0 +1,46 @@
+[0m23:29:13.484827 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112779b20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115cba420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115cb9760>]}
+
+
+============================== 23:29:13.529887 | ca8a678a-1fb9-48ec-a0c1-ed9c4ab89085 ==============================
+[0m23:29:13.529887 [info ] [MainThread]: Running with dbt=1.11.3
+[0m23:29:13.530334 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/Users/ooka/.dbt', 'warn_error': 'None', 'static_parser': 'True', 'write_json': 'True', 'introspect': 'True', 'use_experimental_parser': 'False', 'printer_width': '80', 'cache_selected_only': 'False', 'invocation_command': 'dbt init bigquery_dbt', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'version_check': 'True', 'empty': 'None', 'fail_fast': 'False', 'debug': 'False', 'indirect_selection': 'eager', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'use_colors': 'True', 'no_print': 'None', 'log_format': 'default', 'log_cache_events': 'False'}
+[0m23:29:13.635380 [debug] [MainThread]: Starter project path: /Users/ooka/work/repos/github.com/toshiro3/bigquery-dbt/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m23:29:13.653451 [info ] [MainThread]: 
+Your new dbt project "bigquery_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:29:13.653791 [info ] [MainThread]: Setting up your profile.
+[0m23:41:59.967340 [info ] [MainThread]: Profile bigquery_dbt written to /Users/ooka/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m23:41:59.971646 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 766.5574, "process_in_blocks": "0", "process_kernel_time": 3.01681, "process_mem_max_rss": "421806080", "process_out_blocks": "0", "process_user_time": 11.412791}
+[0m23:41:59.974351 [debug] [MainThread]: Command `dbt init` succeeded at 23:41:59.974155 after 766.56 seconds
+[0m23:41:59.975422 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115cb9760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x165bae780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1659f8050>]}
+[0m23:41:59.976106 [debug] [MainThread]: Flushing usage events
+[0m23:42:01.438111 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:47:29.471908 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107029fa0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1076aa180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1076a9e20>]}
+
+
+============================== 23:47:29.475049 | 3e30f7fa-42c1-4582-b6f9-4affd4c5b970 ==============================
+[0m23:47:29.475049 [info ] [MainThread]: Running with dbt=1.11.3
+[0m23:47:29.475366 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'partial_parse': 'True', 'warn_error': 'None', 'write_json': 'True', 'debug': 'False', 'use_colors': 'True', 'log_path': 'logs', 'quiet': 'False', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'log_format': 'default', 'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'printer_width': '80', 'target_path': 'None', 'cache_selected_only': 'False', 'profiles_dir': '/Users/ooka/.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt list --resource-type source', 'empty': 'None', 'fail_fast': 'False'}
+[0m23:47:29.475841 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/ooka/work/repos/github.com/toshiro3/bigquery-dbt/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:47:29.476231 [debug] [MainThread]: Resource report: {"command_name": "list", "command_success": false, "command_wall_clock_time": 0.04794329, "process_in_blocks": "0", "process_kernel_time": 0.156974, "process_mem_max_rss": "102383616", "process_out_blocks": "0", "process_user_time": 0.650887}
+[0m23:47:29.476514 [debug] [MainThread]: Command `dbt list` failed at 23:47:29.476464 after 0.05 seconds
+[0m23:47:29.476697 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102dbb2c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107501190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106976e10>]}
+[0m23:47:29.476875 [debug] [MainThread]: Flushing usage events
+[0m23:47:30.860458 [debug] [MainThread]: An error was encountered while trying to flush usage events
